@@ -1,0 +1,31 @@
+---
+/**
+ * Unified AI Chat Page
+ *
+ * One chat app for all users:
+ * - Free tier: Works without API keys (Gemini Flash Lite only)
+ * - Premium: Users add their own OpenRouter keys for full model access
+ * - Smart UI: Show/hide features based on user API key status
+ *
+ * Features scale with backend capabilities:
+ * - Reasoning visualization (when available)
+ * - Tool call display (when available)
+ * - Generative UI components (when available)
+ */
+
+import Layout from '@/layouts/Layout.astro';
+import { ChatClientV2 } from '@/components/ai/ChatClientV2';
+
+const title = 'AI Chat - Experience the Future';
+const description = 'Free AI chat with reasoning visualization, tool calls, and dynamic UI generation. 10x faster than ChatGPT.';
+---
+
+<Layout
+  title={title}
+  description={description}
+  sidebarInitialCollapsed={true}
+  hideHeader={true}
+  fullHeight={true}
+>
+  <ChatClientV2 client:only="react" />
+</Layout>

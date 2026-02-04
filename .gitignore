@@ -1,0 +1,35 @@
+# Ignore everything by default
+*
+
+# Whitelist specific directories
+!/.claude/
+!/.claude/**
+!/one/
+!/one/**
+!/web/
+!/web/**
+
+# Whitelist specific files at root level
+!/.gitignore
+!/AGENTS.md
+!/LICENSE.md
+!/CLAUDE.md
+!/README.md
+!/.nvmrc
+!/.mcp.json.backup
+!/scripts/push.sh
+!/scripts/release-cli.sh
+
+# Ensure directories are tracked for whitelisted paths
+!*/
+
+# Explicitly exclude unwanted directories (must come after !*/)
+/apps/
+/backend/
+/cli/
+/docs/
+/import/
+/one.ie/
+/nine-padel/
+one/events/nine-padel/
+.claude/hooks.log
